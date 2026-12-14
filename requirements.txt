@@ -1,0 +1,9 @@
+numpy
+openpyxl
+pandas
+scipy
+statsmodels
+scikit-learn
+matplotlib
+patsy
+joblib
