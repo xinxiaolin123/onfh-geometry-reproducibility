@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/
+results/
+*.xlsx
+*.csv
+*.png
+*.dcm
+*.ckpt
+*.joblib
